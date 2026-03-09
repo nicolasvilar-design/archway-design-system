@@ -1,0 +1,233 @@
+/**
+ * ============================================================
+ *  [Archway] Foundations Library — Design Tokens
+ *  Generated from Figma: https://www.figma.com/design/Us1oNLc2wgmgG3aMuT5dJv
+ *  Prefix: --ds-
+ * ============================================================
+ */
+
+:root {
+
+  /* ============================================================
+   *  COLOR — Primary
+   * ============================================================ */
+
+  --ds-color-primary-black:        #292929;
+  --ds-color-primary-gold:         #FFBC0D;
+  --ds-color-primary-red:          #DB0007;
+  --ds-color-primary-white:        #FFFFFF;
+
+  /* ============================================================
+   *  COLOR — Secondary
+   * ============================================================ */
+
+  --ds-color-secondary-dark-grey:  #6F6F6F;
+  --ds-color-secondary-grey:       #ADADAD;
+  --ds-color-secondary-light-grey: #D6D6D6;
+  --ds-color-secondary-ivory:      #F9F9F9;
+
+  /* ============================================================
+   *  COLOR — Utility / Misc
+   * ============================================================ */
+
+  --ds-color-link-default:         #054ADA;
+  --ds-color-text-primary:         #292929;
+  --ds-color-text-secondary:       #424242;
+  --ds-color-surface-default:      #FFFFFF;
+  --ds-color-surface-subtle:       #F9F9F9;
+  --ds-color-surface-muted:        #F5F5F5;
+
+  /* ============================================================
+   *  TYPOGRAPHY — Font Families
+   * ============================================================ */
+
+  --ds-font-family-brand:   'Speedee', sans-serif;
+  --ds-font-family-system:  'Inter', sans-serif;
+
+  /* ============================================================
+   *  TYPOGRAPHY — Font Weights
+   * ============================================================ */
+
+  --ds-font-weight-regular: 400;
+  --ds-font-weight-bold:    700;
+
+  /* ============================================================
+   *  TYPOGRAPHY — Font Sizes
+   * ============================================================ */
+
+  --ds-font-size-2xs:  12px;
+  --ds-font-size-xs:   14px;
+  --ds-font-size-sm:   16px;
+  --ds-font-size-md:   18px;
+  --ds-font-size-lg:   20px;
+  --ds-font-size-xl:   24px;
+  --ds-font-size-2xl:  30px;
+  --ds-font-size-3xl:  32px;
+  --ds-font-size-4xl:  36px;
+  --ds-font-size-5xl:  40px;
+  --ds-font-size-hero: 68px;
+
+  /* ============================================================
+   *  TYPOGRAPHY — Line Heights
+   * ============================================================ */
+
+  --ds-line-height-tight:   1.2em;
+  --ds-line-height-snug:    1.25em;
+  --ds-line-height-normal:  1.33em;
+  --ds-line-height-relaxed: 1.4em;
+  --ds-line-height-loose:   1.5em;
+
+  /* ============================================================
+   *  TYPOGRAPHY — Letter Spacing
+   * ============================================================ */
+
+  --ds-letter-spacing-tight:  -0.01em;
+  --ds-letter-spacing-normal:  0em;
+  --ds-letter-spacing-wide:    0.015625em;  /* 1.5625% */
+  --ds-letter-spacing-wider:   0.020833em;  /* 2.083%  */
+
+  /* ============================================================
+   *  TYPOGRAPHY — Named Text Styles (composite tokens)
+   *
+   *  Usage: apply --ds-typo-* as shorthand references.
+   *  Each var resolves to a font-size / line-height pair so it
+   *  can be used directly in the `font` shorthand when combined
+   *  with the weight and family vars above.
+   * ============================================================ */
+
+  /* Display */
+  --ds-typo-display-01-size:         var(--ds-font-size-hero);    /* 68px */
+  --ds-typo-display-01-line-height:  1.176em;
+  --ds-typo-display-01-weight:       var(--ds-font-weight-bold);
+  --ds-typo-display-01-letter:       -0.0022em;
+
+  --ds-typo-display-l-size:          var(--ds-font-size-4xl);     /* 36px */
+  --ds-typo-display-l-line-height:   1.222em;
+  --ds-typo-display-l-weight:        var(--ds-font-weight-bold);
+
+  --ds-typo-display-m-size:          var(--ds-font-size-2xl);     /* 30px */
+  --ds-typo-display-m-line-height:   1.2em;
+  --ds-typo-display-m-weight:        var(--ds-font-weight-bold);
+
+  /* Heading */
+  --ds-typo-heading-l-size:          var(--ds-font-size-xl);      /* 24px */
+  --ds-typo-heading-l-line-height:   1.333em;
+  --ds-typo-heading-l-weight:        var(--ds-font-weight-bold);
+  --ds-typo-heading-l-letter:        -0.01em;
+
+  --ds-typo-heading-m-size:          var(--ds-font-size-lg);      /* 20px */
+  --ds-typo-heading-m-line-height:   1.4em;
+  --ds-typo-heading-m-weight:        var(--ds-font-weight-bold);
+  --ds-typo-heading-m-letter:        -0.01em;
+
+  --ds-typo-heading-s-size:          var(--ds-font-size-md);      /* 18px */
+  --ds-typo-heading-s-line-height:   1.333em;
+  --ds-typo-heading-s-weight:        var(--ds-font-weight-bold);
+  --ds-typo-heading-s-letter:        -0.01em;
+
+  --ds-typo-heading-xs-size:         var(--ds-font-size-sm);      /* 16px */
+  --ds-typo-heading-xs-line-height:  1.5em;
+  --ds-typo-heading-xs-weight:       var(--ds-font-weight-bold);
+  --ds-typo-heading-xs-letter:       0.015625em;
+
+  /* Body */
+  --ds-typo-body-l-size:             var(--ds-font-size-xs);      /* 14px */
+  --ds-typo-body-l-line-height:      1.429em;
+  --ds-typo-body-l-weight:           var(--ds-font-weight-regular);
+
+  --ds-typo-body-s-01-size:          var(--ds-font-size-2xs);     /* 12px */
+  --ds-typo-body-s-01-line-height:   1.333em;
+  --ds-typo-body-s-01-weight:        var(--ds-font-weight-regular);
+  --ds-typo-body-s-01-letter:        -0.0125em;
+
+  --ds-typo-body-s-02-size:          var(--ds-font-size-2xs);     /* 12px */
+  --ds-typo-body-s-02-line-height:   1.333em;
+  --ds-typo-body-s-02-weight:        var(--ds-font-weight-bold);
+  --ds-typo-body-s-02-letter:        -0.0125em;
+
+  /* Text / Caption */
+  --ds-typo-text-xs-size:            var(--ds-font-size-2xs);     /* 12px */
+  --ds-typo-text-xs-line-height:     1.333em;
+  --ds-typo-text-xs-weight:          var(--ds-font-weight-regular);
+  --ds-typo-text-xs-letter:          0.020833em;
+
+  /* ============================================================
+   *  SPACING
+   *  Base unit: 4px  |  Scale: 4 → 8 → 12 → 16 → 24 → 32 …
+   * ============================================================ */
+
+  --ds-space-0:    0px;
+  --ds-space-1:    4px;
+  --ds-space-2:    8px;
+  --ds-space-3:    12px;
+  --ds-space-4:    16px;
+  --ds-space-5:    20px;
+  --ds-space-6:    24px;
+  --ds-space-8:    32px;
+  --ds-space-10:   40px;
+  --ds-space-12:   48px;
+  --ds-space-16:   64px;
+  --ds-space-20:   80px;
+  --ds-space-24:   96px;
+  --ds-space-30:   120px;
+
+  /* Semantic spacing aliases */
+  --ds-spacing-component-xs:   var(--ds-space-2);   /*  8px */
+  --ds-spacing-component-sm:   var(--ds-space-4);   /* 16px */
+  --ds-spacing-component-md:   var(--ds-space-6);   /* 24px */
+  --ds-spacing-component-lg:   var(--ds-space-8);   /* 32px */
+  --ds-spacing-layout-sm:      var(--ds-space-10);  /* 40px */
+  --ds-spacing-layout-md:      var(--ds-space-12);  /* 48px */
+  --ds-spacing-layout-lg:      var(--ds-space-16);  /* 64px */
+  --ds-spacing-layout-xl:      var(--ds-space-20);  /* 80px */
+  --ds-spacing-layout-2xl:     var(--ds-space-24);  /* 96px */
+
+  /* ============================================================
+   *  BORDER RADIUS
+   * ============================================================ */
+
+  --ds-radius-none:   0px;
+  --ds-radius-xs:     4px;
+  --ds-radius-sm:     6px;
+  --ds-radius-md:     8px;
+  --ds-radius-lg:     12px;
+  --ds-radius-xl:     16px;
+  --ds-radius-2xl:    32px;
+  --ds-radius-full:   9999px;
+
+  /* Semantic border-radius aliases */
+  --ds-radius-button:     var(--ds-radius-md);    /*  8px — CTA buttons     */
+  --ds-radius-card:       var(--ds-radius-xl);    /* 16px — cards           */
+  --ds-radius-sheet:      var(--ds-radius-2xl) var(--ds-radius-2xl) 0px 0px;
+                                                  /* bottom sheet / drawer  */
+  --ds-radius-input:      var(--ds-radius-md);    /*  8px — form inputs     */
+  --ds-radius-badge:      var(--ds-radius-xs);    /*  4px — small badges    */
+  --ds-radius-tooltip:    var(--ds-radius-sm);    /*  6px — tooltips        */
+
+  /* ============================================================
+   *  ELEVATION / SHADOWS
+   * ============================================================ */
+
+  --ds-elevation-1:          0px 2px 4px 0px rgba(41, 41, 41, 0.10);
+  --ds-elevation-2:          0px 4px 12px 0px rgba(41, 41, 41, 0.15);
+  --ds-elevation-3:          0px 8px 24px 0px rgba(41, 41, 41, 0.20);
+
+  --ds-elevation-deep-1:     0px 4px 8px 0px rgba(41, 41, 41, 0.20);
+  --ds-elevation-deep-2:     0px 8px 16px 0px rgba(41, 41, 41, 0.25);
+  --ds-elevation-deep-3:     0px 16px 32px 0px rgba(41, 41, 41, 0.35);
+
+  --ds-elevation-bordered:   0px 8px 16px 0px rgba(41, 41, 41, 0.16);
+
+  /* ============================================================
+   *  Z-INDEX SCALE
+   * ============================================================ */
+
+  --ds-z-index-base:     0;
+  --ds-z-index-raised:   10;
+  --ds-z-index-dropdown: 100;
+  --ds-z-index-sticky:   200;
+  --ds-z-index-overlay:  300;
+  --ds-z-index-modal:    400;
+  --ds-z-index-toast:    500;
+
+}
