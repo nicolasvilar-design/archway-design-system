@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ============================================================
+    tokens.xml
+    Archway Design System — Foundations Library
+    Auto-generated from Figma: [Archway] Foundations Library
+    Source: https://www.figma.com/design/Us1oNLc2wgmgG3aMuT5dJv/
+    Prefix: ds_
+    ============================================================
+
+    Usage in XML layouts:
+        @color/ds_color_primary_gold
+        @dimen/ds_spacing_16
+        @dimen/ds_radius_m
+
+    Usage in Jetpack Compose (via MaterialTheme or DesignTokens object):
+        See DesignTokens.kt (companion Compose file)
+    ============================================================
+-->
+<resources>
+
+    <!-- ═══════════════════════════════════════════════
+         COLORS — Primary
+         ═══════════════════════════════════════════════ -->
+
+    <!-- McDonald's Gold — Primary brand color, CTAs, highlights -->
+    <color name="ds_color_primary_gold">#FFBC0D</color>
+    <!-- McDonald's Black — Primary text, dark surfaces -->
+    <color name="ds_color_primary_black">#FF292929</color>
+    <!-- McDonald's Red — Destructive actions, alerts, brand accent -->
+    <color name="ds_color_primary_red">#FFDB0007</color>
+    <!-- White — Surfaces, cards, icon fills -->
+    <color name="ds_color_primary_white">#FFFFFFFF</color>
+
+    <!-- ═══════════════════════════════════════════════
+         COLORS — Secondary
+         ═══════════════════════════════════════════════ -->
+
+    <!-- Dark Grey — Secondary text, captions -->
+    <color name="ds_color_secondary_dark_grey">#FF6F6F6F</color>
+    <!-- Mid Grey — Dividers, placeholder text -->
+    <color name="ds_color_secondary_grey">#FFADADAD</color>
+    <!-- Light Grey — Borders, disabled states -->
+    <color name="ds_color_secondary_light_grey">#FFD6D6D6</color>
+    <!-- Blue — Links, informational elements -->
+    <color name="ds_color_secondary_blue">#FF006BAE</color>
+    <!-- Orange — Promotional accents -->
+    <color name="ds_color_secondary_orange">#FFFE8234</color>
+    <!-- Ivory — Background surfaces, headers -->
+    <color name="ds_color_secondary_ivory">#FFF9F9F9</color>
+
+    <!-- ═══════════════════════════════════════════════
+         COLORS — Tertiary / Semantic
+         ═══════════════════════════════════════════════ -->
+
+    <!-- Green — Success states -->
+    <color name="ds_color_tertiary_green">#FF1F6437</color>
+    <!-- Light Green — Success toast border, positive indicators -->
+    <color name="ds_color_tertiary_light_green">#FFA9C141</color>
+    <!-- Fuschia — Tertiary accent -->
+    <color name="ds_color_tertiary_fuschia">#FF9A0A4D</color>
+    <!-- Disabled — Disabled state indicator -->
+    <color name="ds_color_disabled">#FFE2EABF</color>
+
+    <!-- ═══════════════════════════════════════════════
+         COLORS — Accessible Accents
+         ═══════════════════════════════════════════════ -->
+
+    <!-- Accent Gold (AA compliant on dark backgrounds) -->
+    <color name="ds_color_accent_gold">#FFC08B00</color>
+    <!-- Accessible Red (AA compliant) -->
+    <color name="ds_color_accent_red">#FFFA4D56</color>
+    <!-- Link hover/default -->
+    <color name="ds_color_link_hover">#FF054ADA</color>
+
+    <!-- ═══════════════════════════════════════════════
+         COLORS — Gold Scale
+         ═══════════════════════════════════════════════ -->
+
+    <color name="ds_color_gold_50">#FFFFF8E7</color>
+    <color name="ds_color_gold_100">#FFFFF5DB</color>
+    <color name="ds_color_gold_200">#FFFFE7A8</color>
+    <color name="ds_color_gold_300">#FFFFD976</color>
+    <color name="ds_color_gold_400">#FFFFCB43</color>
+    <color name="ds_color_gold_500">#FFFFBC0D</color><!-- primary -->
+    <color name="ds_color_gold_600">#FFDB9E00</color>
+    <color name="ds_color_gold_700">#FFA87A00</color>
+    <color name="ds_color_gold_800">#FF755500</color>
+    <color name="ds_color_gold_900">#FF423000</color>
+
+    <!-- ═══════════════════════════════════════════════
+         COLORS — Red Scale
+         ═══════════════════════════════════════════════ -->
+
+    <color name="ds_color_red_50">#FFFFF0F0</color>
+    <color name="ds_color_red_100">#FFFFDBDC</color>
+    <color name="ds_color_red_200">#FFFFA9AB</color>
+    <color name="ds_color_red_300">#FFFF757A</color>
+    <color name="ds_color_red_400">#FFFF4248</color>
+    <color name="ds_color_red_500">#FFFF1017</color>
+    <color name="ds_color_red_600">#FFDB0007</color><!-- primary -->
+    <color name="ds_color_red_700">#FF750004</color>
+    <color name="ds_color_red_800">#FF420002</color>
+
+    <!-- ═══════════════════════════════════════════════
+         COLORS — Neutral/Grey Scale
+         ═══════════════════════════════════════════════ -->
+
+    <color name="ds_color_neutral_50">#FFF5F5F5</color>
+    <color name="ds_color_neutral_100">#FFDBDBDB</color>
+    <color name="ds_color_neutral_200">#FFC2C2C2</color>
+    <color name="ds_color_neutral_300">#FFA8A8A8</color>
+    <color name="ds_color_neutral_400">#FF8F8F8F</color>
+    <color name="ds_color_neutral_500">#FF757575</color>
+    <color name="ds_color_neutral_600">#FF5C5C5C</color>
+    <color name="ds_color_neutral_700">#FF424242</color>
+    <color name="ds_color_neutral_900">#FF0F0F0F</color>
+
+    <!-- ═══════════════════════════════════════════════
+         COLORS — Green Scale
+         ═══════════════════════════════════════════════ -->
+
+    <color name="ds_color_green_50">#FFEFFAF3</color>
+    <color name="ds_color_green_100">#FFC8EED6</color>
+    <color name="ds_color_green_200">#FFA1E2B8</color>
+    <color name="ds_color_green_300">#FF7AD69A</color>
+    <color name="ds_color_green_400">#FF53CA7D</color>
+    <color name="ds_color_green_500">#FF37B362</color>
+    <color name="ds_color_green_600">#FF2B8C4D</color><!-- primary green -->
+    <color name="ds_color_green_700">#FF1F6437</color>
+    <color name="ds_color_green_800">#FF133E22</color>
+
+    <!-- ═══════════════════════════════════════════════
+         COLORS — Blue Scale
+         ═══════════════════════════════════════════════ -->
+
+    <color name="ds_color_blue_50">#FFE8F0FC</color>
+    <color name="ds_color_blue_100">#FFCDDEF9</color>
+    <color name="ds_color_blue_200">#FFA0C0F3</color>
+    <color name="ds_color_blue_300">#FF72A2EE</color>
+    <color name="ds_color_blue_400">#FF4584E8</color>
+    <color name="ds_color_blue_500">#FF1B67DF</color>
+    <color name="ds_color_blue_600">#FF1652B1</color>
+    <color name="ds_color_blue_700">#FF103C82</color>
+    <color name="ds_color_blue_800">#FF0B2856</color>
+    <color name="ds_color_blue_900">#FF051329</color>
+
+    <!-- ═══════════════════════════════════════════════
+         TYPOGRAPHY — Font Sizes (sp)
+         ═══════════════════════════════════════════════ -->
+
+    <!-- Display Large — 36sp -->
+    <dimen name="ds_font_size_display_l">36sp</dimen>
+    <!-- Display Medium — 30sp -->
+    <dimen name="ds_font_size_display_m">30sp</dimen>
+    <!-- Heading Large — 24sp -->
+    <dimen name="ds_font_size_heading_l">24sp</dimen>
+    <!-- Heading Medium — 20sp -->
+    <dimen name="ds_font_size_heading_m">20sp</dimen>
+    <!-- Heading Small — 18sp -->
+    <dimen name="ds_font_size_heading_s">18sp</dimen>
+    <!-- Body Medium — 16sp -->
+    <dimen name="ds_font_size_body_m">16sp</dimen>
+    <!-- Body Small — 14sp -->
+    <dimen name="ds_font_size_body_s">14sp</dimen>
+    <!-- Body XSmall / Legal — 12sp -->
+    <dimen name="ds_font_size_body_xs">12sp</dimen>
+    <!-- Label Large — 16sp -->
+    <dimen name="ds_font_size_label_l">16sp</dimen>
+    <!-- Label Medium — 14sp -->
+    <dimen name="ds_font_size_label_m">14sp</dimen>
+    <!-- Label Small — 12sp -->
+    <dimen name="ds_font_size_label_s">12sp</dimen>
+
+    <!-- ═══════════════════════════════════════════════
+         TYPOGRAPHY — Line Heights (dp)
+         ═══════════════════════════════════════════════ -->
+
+    <!-- Display Large line height: 44dp -->
+    <dimen name="ds_line_height_display_l">44dp</dimen>
+    <!-- Display Medium line height: 36dp -->
+    <dimen name="ds_line_height_display_m">36dp</dimen>
+    <!-- Heading Large line height: 32dp -->
+    <dimen name="ds_line_height_heading_l">32dp</dimen>
+    <!-- Heading Medium line height: 28dp -->
+    <dimen name="ds_line_height_heading_m">28dp</dimen>
+    <!-- Heading Small line height: 24dp -->
+    <dimen name="ds_line_height_heading_s">24dp</dimen>
+    <!-- Body Medium line height: 24dp -->
+    <dimen name="ds_line_height_body_m">24dp</dimen>
+    <!-- Body Small line height: 20dp -->
+    <dimen name="ds_line_height_body_s">20dp</dimen>
+    <!-- Body XSmall line height: 16dp -->
+    <dimen name="ds_line_height_body_xs">16dp</dimen>
+    <!-- Label Large line height: 24dp -->
+    <dimen name="ds_line_height_label_l">24dp</dimen>
+    <!-- Label Medium line height: 20dp -->
+    <dimen name="ds_line_height_label_m">20dp</dimen>
+    <!-- Label Small line height: 16dp -->
+    <dimen name="ds_line_height_label_s">16dp</dimen>
+
+    <!-- ═══════════════════════════════════════════════
+         TYPOGRAPHY — Letter Spacing (em ratio, stored as float)
+         Use with TextPaint.letterSpacing in code:
+             textPaint.letterSpacing = 0.016f  // 1.6% em
+         ═══════════════════════════════════════════════ -->
+
+    <!-- Display / Heading: 0 -->
+    <item name="ds_letter_spacing_display" format="float" type="dimen">0.0</item>
+    <item name="ds_letter_spacing_heading" format="float" type="dimen">0.0</item>
+    <!-- Body M/M2: ~1.56% em -->
+    <item name="ds_letter_spacing_body_m" format="float" type="dimen">0.016</item>
+    <!-- Body S/S2: ~1.79% em -->
+    <item name="ds_letter_spacing_body_s" format="float" type="dimen">0.018</item>
+    <!-- Body XS / Label S: ~2.08% em -->
+    <item name="ds_letter_spacing_body_xs" format="float" type="dimen">0.021</item>
+
+    <!-- ═══════════════════════════════════════════════
+         TYPOGRAPHY — Font name string
+         ═══════════════════════════════════════════════ -->
+
+    <string name="ds_font_family">speedee</string>
+
+    <!-- ═══════════════════════════════════════════════
+         SPACING — 8pt grid system (dp)
+         ═══════════════════════════════════════════════ -->
+
+    <!-- spacing-0: 0dp -->
+    <dimen name="ds_spacing_0">0dp</dimen>
+    <!-- spacing-4: 4dp — Exception: icon-text gap, label-input gap -->
+    <dimen name="ds_spacing_4">4dp</dimen>
+    <!-- spacing-8: 8dp — Title-to-paragraph, internal rhythm -->
+    <dimen name="ds_spacing_8">8dp</dimen>
+    <!-- spacing-16: 16dp — Sacred lateral margin, grid gutters -->
+    <dimen name="ds_spacing_16">16dp</dimen>
+    <!-- spacing-24: 24dp — Content group separator -->
+    <dimen name="ds_spacing_24">24dp</dimen>
+    <!-- spacing-32: 32dp — Thematic division between sections -->
+    <dimen name="ds_spacing_32">32dp</dimen>
+    <!-- spacing-40: 40dp — Header ↔ marketing block gap -->
+    <dimen name="ds_spacing_40">40dp</dimen>
+    <!-- spacing-48: 48dp — Reading zone ↔ decision zone separator -->
+    <dimen name="ds_spacing_48">48dp</dimen>
+    <!-- spacing-56: 56dp — Functional height reference -->
+    <dimen name="ds_spacing_56">56dp</dimen>
+    <!-- spacing-64: 64dp — Low density / high visual impact -->
+    <dimen name="ds_spacing_64">64dp</dimen>
+
+    <!-- ═══════════════════════════════════════════════
+         CORNER RADIUS — Scale of 4 (dp)
+         Balance Rule: inner radius = outer radius − 4dp
+         ═══════════════════════════════════════════════ -->
+
+    <!-- Radius-XS: 4dp — Micro-components: Badges, quantity indicators, "New" tags -->
+    <dimen name="ds_radius_xs">4dp</dimen>
+    <!-- Radius-S: 8dp — Nested elements: Primary buttons, text inputs, child components -->
+    <dimen name="ds_radius_s">8dp</dimen>
+    <!-- Radius-M: 12dp — Standard (default): Product cards, message cards, banners, snackbars -->
+    <dimen name="ds_radius_m">12dp</dimen>
+    <!-- Radius-L: 16dp — Large containers: Bottom sheets, dialogs, full-screen modals -->
+    <dimen name="ds_radius_l">16dp</dimen>
+    <!-- Radius-Full: 999dp — Pills: chips, floating badges, pill buttons -->
+    <dimen name="ds_radius_full">999dp</dimen>
+
+    <!-- ═══════════════════════════════════════════════
+         ELEVATION / SHADOWS
+         ═══════════════════════════════════════════════ -->
+
+    <!-- Elevation Bordered Down: 8dp shadow -->
+    <dimen name="ds_elevation_bordered_down">8dp</dimen>
+    <!-- Default card elevation -->
+    <dimen name="ds_elevation_card">4dp</dimen>
+
+</resources>
