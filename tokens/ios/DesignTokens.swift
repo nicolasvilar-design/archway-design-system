@@ -1,384 +1,186 @@
-// ============================================================
 // DesignTokens.swift
-// Archway Design System — Foundations Library
-// Auto-generated from Figma: [Archway] Foundations Library
-// Source: https://www.figma.com/design/Us1oNLc2wgmgG3aMuT5dJv/
-// ============================================================
+// Archway Design System — Auto-generado desde Figma
+// 2026-03-10 — NO editar manualmente
 
-import SwiftUI
 import UIKit
-
-// MARK: - Design Tokens
 
 public enum DesignTokens {
 
-    // MARK: - Colors
-
     public enum Color {
-
-        // MARK: Primary
-        /// #FFBC0D — McDonald's Gold. Primary brand color, CTAs, highlights.
-        public static let primaryGold          = SwiftUI.Color(hex: "#FFBC0D")
-        /// #292929 — McDonald's Black. Primary text, backgrounds.
-        public static let primaryBlack         = SwiftUI.Color(hex: "#292929")
-        /// #DB0007 — McDonald's Red. Destructive actions, alerts, brand accent.
-        public static let primaryRed           = SwiftUI.Color(hex: "#DB0007")
-        /// #FFFFFF — White. Surfaces, cards, icon fills.
-        public static let primaryWhite         = SwiftUI.Color(hex: "#FFFFFF")
-
-        // MARK: Secondary
-        /// #6F6F6F — Dark Grey. Secondary text, captions.
-        public static let secondaryDarkGrey    = SwiftUI.Color(hex: "#6F6F6F")
-        /// #ADADAD — Mid Grey. Dividers, placeholder text.
-        public static let secondaryGrey        = SwiftUI.Color(hex: "#ADADAD")
-        /// #D6D6D6 — Light Grey. Borders, disabled states.
-        public static let secondaryLightGrey   = SwiftUI.Color(hex: "#D6D6D6")
-        /// #006BAE — Blue. Links, informational elements.
-        public static let secondaryBlue        = SwiftUI.Color(hex: "#006BAE")
-        /// #FE8234 — Orange. Promotional accents.
-        public static let secondaryOrange      = SwiftUI.Color(hex: "#FE8234")
-        /// #F9F9F9 — Ivory. Background surfaces, headers.
-        public static let secondaryIvory       = SwiftUI.Color(hex: "#F9F9F9")
-
-        // MARK: Tertiary / Semantic
-        /// #1F6437 — Green. Success states.
-        public static let tertiaryGreen        = SwiftUI.Color(hex: "#1F6437")
-        /// #A9C141 — Light Green. Success toast border, positive indicators.
-        public static let tertiaryLightGreen   = SwiftUI.Color(hex: "#A9C141")
-        /// #9A0A4D — Fuschia. Tertiary accent.
-        public static let tertiaryFuschia      = SwiftUI.Color(hex: "#9A0A4D")
-
-        // MARK: Accessible Accents
-        /// #C08B00 — Accent Gold (accessible, AA contrast on dark).
-        public static let accentGold           = SwiftUI.Color(hex: "#C08B00")
-        /// #FA4D56 — Accessible Red. Error indicators (AA compliant).
-        public static let accentRed            = SwiftUI.Color(hex: "#FA4D56")
-
-        // MARK: Gold Scale
-        public static let gold50               = SwiftUI.Color(hex: "#FFF8E7")
-        public static let gold100              = SwiftUI.Color(hex: "#FFF5DB")
-        public static let gold200              = SwiftUI.Color(hex: "#FFE7A8")
-        public static let gold300              = SwiftUI.Color(hex: "#FFD976")
-        public static let gold400              = SwiftUI.Color(hex: "#FFCB43")
-        public static let gold500              = SwiftUI.Color(hex: "#FFBC0D") // primary
-        public static let gold600              = SwiftUI.Color(hex: "#DB9E00")
-        public static let gold700              = SwiftUI.Color(hex: "#A87A00")
-        public static let gold800              = SwiftUI.Color(hex: "#755500")
-        public static let gold900              = SwiftUI.Color(hex: "#423000")
-
-        // MARK: Red Scale
-        public static let red50                = SwiftUI.Color(hex: "#FFF0F0")
-        public static let red100               = SwiftUI.Color(hex: "#FFDBDC")
-        public static let red200               = SwiftUI.Color(hex: "#FFA9AB")
-        public static let red300               = SwiftUI.Color(hex: "#FF757A")
-        public static let red400               = SwiftUI.Color(hex: "#FF4248")
-        public static let red500               = SwiftUI.Color(hex: "#FF1017")
-        public static let red600               = SwiftUI.Color(hex: "#DB0007") // primary
-        public static let red700               = SwiftUI.Color(hex: "#750004")
-        public static let red800               = SwiftUI.Color(hex: "#420002")
-
-        // MARK: Neutral/Grey Scale
-        public static let neutral50            = SwiftUI.Color(hex: "#F5F5F5")
-        public static let neutral100           = SwiftUI.Color(hex: "#DBDBDB")
-        public static let neutral200           = SwiftUI.Color(hex: "#C2C2C2")
-        public static let neutral300           = SwiftUI.Color(hex: "#A8A8A8")
-        public static let neutral400           = SwiftUI.Color(hex: "#8F8F8F")
-        public static let neutral500           = SwiftUI.Color(hex: "#757575")
-        public static let neutral600           = SwiftUI.Color(hex: "#5C5C5C")
-        public static let neutral700           = SwiftUI.Color(hex: "#424242")
-        public static let neutral900           = SwiftUI.Color(hex: "#0F0F0F")
-
-        // MARK: Green Scale
-        public static let green50              = SwiftUI.Color(hex: "#EFFAF3")
-        public static let green100             = SwiftUI.Color(hex: "#C8EED6")
-        public static let green200             = SwiftUI.Color(hex: "#A1E2B8")
-        public static let green300             = SwiftUI.Color(hex: "#7AD69A")
-        public static let green400             = SwiftUI.Color(hex: "#53CA7D")
-        public static let green500             = SwiftUI.Color(hex: "#37B362")
-        public static let green600             = SwiftUI.Color(hex: "#2B8C4D") // primary green
-        public static let green700             = SwiftUI.Color(hex: "#1F6437")
-        public static let green800             = SwiftUI.Color(hex: "#133E22")
-
-        // MARK: Blue Scale
-        public static let blue50               = SwiftUI.Color(hex: "#E8F0FC")
-        public static let blue100              = SwiftUI.Color(hex: "#CDDEF9")
-        public static let blue200              = SwiftUI.Color(hex: "#A0C0F3")
-        public static let blue300              = SwiftUI.Color(hex: "#72A2EE")
-        public static let blue400              = SwiftUI.Color(hex: "#4584E8")
-        public static let blue500              = SwiftUI.Color(hex: "#1B67DF")
-        public static let blue600              = SwiftUI.Color(hex: "#1652B1")
-        public static let blue700              = SwiftUI.Color(hex: "#103C82")
-        public static let blue800              = SwiftUI.Color(hex: "#0B2856")
-        public static let blue900              = SwiftUI.Color(hex: "#051329")
-
-        // MARK: Links
-        /// #054ADA — Link default / hover.
-        public static let linkHover            = SwiftUI.Color(hex: "#054ADA")
+        public static let goldBrand = UIColor(hex: "#FFBC0D") // gold-brand
+        public static let redBrand = UIColor(hex: "#DB0007") // red-brand
+        public static let blackBrand = UIColor(hex: "#292929") // black-brand
+        public static let white = UIColor(hex: "#FFFFFF") // white
+        public static let gold50 = UIColor(hex: "#FFF8E7") // gold-50
+        public static let gold100 = UIColor(hex: "#FFF5DB") // gold-100
+        public static let gold200 = UIColor(hex: "#FFE7A8") // gold-200
+        public static let gold300 = UIColor(hex: "#FFD976") // gold-300
+        public static let gold400 = UIColor(hex: "#FFCB43") // gold-400
+        public static let gold500 = UIColor(hex: "#FFBC0D") // gold-500
+        public static let gold600 = UIColor(hex: "#DB9E00") // gold-600
+        public static let gold700 = UIColor(hex: "#A87A00") // gold-700
+        public static let gold800 = UIColor(hex: "#755500") // gold-800
+        public static let gold900 = UIColor(hex: "#423000") // gold-900
+        public static let red50 = UIColor(hex: "#FFF0F0") // red-50
+        public static let red100 = UIColor(hex: "#FFDBDC") // red-100
+        public static let red200 = UIColor(hex: "#FFA9AB") // red-200
+        public static let red300 = UIColor(hex: "#FF757A") // red-300
+        public static let red400 = UIColor(hex: "#FF4248") // red-400
+        public static let red500 = UIColor(hex: "#FF1017") // red-500
+        public static let red600 = UIColor(hex: "#DB0007") // red-600
+        public static let red800 = UIColor(hex: "#750004") // red-800
+        public static let red900 = UIColor(hex: "#420002") // red-900
+        public static let neutral50 = UIColor(hex: "#F5F5F5") // neutral-50
+        public static let neutral100 = UIColor(hex: "#DBDBDB") // neutral-100
+        public static let neutral200 = UIColor(hex: "#C2C2C2") // neutral-200
+        public static let neutral300 = UIColor(hex: "#A8A8A8") // neutral-300
+        public static let neutral400 = UIColor(hex: "#8F8F8F") // neutral-400
+        public static let neutral500 = UIColor(hex: "#757575") // neutral-500
+        public static let neutral600 = UIColor(hex: "#5C5C5C") // neutral-600
+        public static let neutral700 = UIColor(hex: "#424242") // neutral-700
+        public static let neutral800 = UIColor(hex: "#292929") // neutral-800
+        public static let neutral900 = UIColor(hex: "#0F0F0F") // neutral-900
+        public static let green100 = UIColor(hex: "#EFFAF3") // green-100
+        public static let green200 = UIColor(hex: "#C8EED6") // green-200
+        public static let green300 = UIColor(hex: "#A1E2B8") // green-300
+        public static let green400 = UIColor(hex: "#7AD69A") // green-400
+        public static let green500 = UIColor(hex: "#53CA7D") // green-500
+        public static let green600 = UIColor(hex: "#37B362") // green-600
+        public static let green700 = UIColor(hex: "#2B8C4D") // green-700
+        public static let green800 = UIColor(hex: "#1F6437") // green-800
+        public static let green900 = UIColor(hex: "#133E22") // green-900
+        public static let lime100 = UIColor(hex: "#F3F6E4") // lime-100
+        public static let lime200 = UIColor(hex: "#E2EABF") // lime-200
+        public static let lime300 = UIColor(hex: "#D0DD97") // lime-300
+        public static let lime400 = UIColor(hex: "#BFD071") // lime-400
+        public static let lime500 = UIColor(hex: "#AEC34B") // lime-500
+        public static let lime600 = UIColor(hex: "#90A536") // lime-600
+        public static let lime700 = UIColor(hex: "#6F7F2A") // lime-700
+        public static let lime800 = UIColor(hex: "#4D581D") // lime-800
+        public static let lime900 = UIColor(hex: "#2C3210") // lime-900
+        public static let darkBlue100 = UIColor(hex: "#E8F0FC") // dark-blue-100
+        public static let darkBlue200 = UIColor(hex: "#CDDEF9") // dark-blue-200
+        public static let darkBlue300 = UIColor(hex: "#A0C0F3") // dark-blue-300
+        public static let darkBlue400 = UIColor(hex: "#72A2EE") // dark-blue-400
+        public static let darkBlue500 = UIColor(hex: "#4584E8") // dark-blue-500
+        public static let darkBlue600 = UIColor(hex: "#1B67DF") // dark-blue-600
+        public static let darkBlue700 = UIColor(hex: "#1652B1") // dark-blue-700
+        public static let darkBlue800 = UIColor(hex: "#103C82") // dark-blue-800
+        public static let darkBlue900 = UIColor(hex: "#0B2856") // dark-blue-900
+        public static let darkBlue950 = UIColor(hex: "#051329") // dark-blue-950
+        public static let blue100 = UIColor(hex: "#E0F3FF") // blue-100
+        public static let blue200 = UIColor(hex: "#ADE0FF") // blue-200
+        public static let blue300 = UIColor(hex: "#7ACCFF") // blue-300
+        public static let blue400 = UIColor(hex: "#47B8FF") // blue-400
+        public static let blue500 = UIColor(hex: "#14A5FF") // blue-500
+        public static let blue600 = UIColor(hex: "#008AE0") // blue-600
+        public static let blue700 = UIColor(hex: "#006BAE") // blue-700
+        public static let blue800 = UIColor(hex: "#004B7A") // blue-800
+        public static let blue900 = UIColor(hex: "#002C47") // blue-900
+        public static let fuschia100 = UIColor(hex: "#FDD9E9") // fuschia-100
+        public static let fuschia200 = UIColor(hex: "#F9A9CE") // fuschia-200
+        public static let fuschia300 = UIColor(hex: "#F679B3") // fuschia-300
+        public static let fuschia400 = UIColor(hex: "#F34998") // fuschia-400
+        public static let fuschia500 = UIColor(hex: "#F0197D") // fuschia-500
+        public static let fuschia700 = UIColor(hex: "#9A0A4D") // fuschia-700
+        public static let fuschia800 = UIColor(hex: "#690735") // fuschia-800
+        public static let fuschia900 = UIColor(hex: "#39041D") // fuschia-900
+        public static let purple100 = UIColor(hex: "#F9E6FF") // purple-100
+        public static let purple200 = UIColor(hex: "#ECB4FE") // purple-200
+        public static let purple300 = UIColor(hex: "#E082FD") // purple-300
+        public static let purple400 = UIColor(hex: "#D34FFC") // purple-400
+        public static let purple500 = UIColor(hex: "#C71DFB") // purple-500
+        public static let purple600 = UIColor(hex: "#AD04E2") // purple-600
+        public static let purple700 = UIColor(hex: "#8703B0") // purple-700
+        public static let purple800 = UIColor(hex: "#5F027C") // purple-800
+        public static let purple900 = UIColor(hex: "#3A014B") // purple-900
+        public static let orange100 = UIColor(hex: "#FFE0CC") // orange-100
+        public static let orange200 = UIColor(hex: "#FEC099") // orange-200
+        public static let orange300 = UIColor(hex: "#FEA167") // orange-300
+        public static let orange400 = UIColor(hex: "#FE8234") // orange-400
+        public static let orange500 = UIColor(hex: "#FE6301") // orange-500
+        public static let orange600 = UIColor(hex: "#CB4F01") // orange-600
+        public static let orange700 = UIColor(hex: "#983B01") // orange-700
+        public static let orange800 = UIColor(hex: "#662800") // orange-800
+        public static let orange900 = UIColor(hex: "#331400") // orange-900
+        public static let mcdonaldSGold = UIColor(hex: "#FFBC0D") // mcdonald-s-gold
+        public static let mcdonaldSRed = UIColor(hex: "#DB0007") // mcdonald-s-red
+        public static let black = UIColor(hex: "#292929") // black
+        public static let green = UIColor(hex: "#1F6437") // green
+        public static let lime = UIColor(hex: "#E2EABF") // lime
+        public static let darkBlue = UIColor(hex: "#103C82") // dark-blue
+        public static let blue = UIColor(hex: "#006BAE") // blue
+        public static let fuschia = UIColor(hex: "#9A0A4D") // fuschia
+        public static let purple = UIColor(hex: "#7E0DFF") // purple
+        public static let orange = UIColor(hex: "#FE8234") // orange
+        public static let beige = UIColor(hex: "#B69A81") // beige
+        public static let blueDisabled = UIColor(hex: "#CCF0FF") // blue-disabled
+        public static let greenDisabled = UIColor(hex: "#E2EABF") // green-disabled
+        public static let lightGreen = UIColor(hex: "#A9C141") // light-green
+        public static let darkRed = UIColor(hex: "#9A0005") // dark-red
+        public static let accentRed = UIColor(hex: "#FA4D56") // accent-red
+        public static let redDisabled = UIColor(hex: "#FFCEC4") // red-disabled
+        public static let goldDisabled = UIColor(hex: "#FFE49E") // gold-disabled
+        public static let accentGold = UIColor(hex: "#C08B00") // accent-gold
+        public static let grimace = UIColor(hex: "#5F027C") // grimace
+        public static let darkGrey = UIColor(hex: "#6F6F6F") // dark-grey
+        public static let greenEurope = UIColor(hex: "#264F36") // green-europe
+        public static let grey = UIColor(hex: "#ADADAD") // grey
+        public static let lightGrey = UIColor(hex: "#D6D6D6") // light-grey
+        public static let ivory = UIColor(hex: "#F9F9F9") // ivory
     }
-
-    // MARK: - UIColor aliases (UIKit)
-
-    public enum UIColor {
-        public static let primaryGold          = UIKit.UIColor(hex: "#FFBC0D")
-        public static let primaryBlack         = UIKit.UIColor(hex: "#292929")
-        public static let primaryRed           = UIKit.UIColor(hex: "#DB0007")
-        public static let primaryWhite         = UIKit.UIColor(hex: "#FFFFFF")
-        public static let secondaryDarkGrey    = UIKit.UIColor(hex: "#6F6F6F")
-        public static let secondaryGrey        = UIKit.UIColor(hex: "#ADADAD")
-        public static let secondaryLightGrey   = UIKit.UIColor(hex: "#D6D6D6")
-        public static let secondaryBlue        = UIKit.UIColor(hex: "#006BAE")
-        public static let secondaryIvory       = UIKit.UIColor(hex: "#F9F9F9")
-        public static let tertiaryGreen        = UIKit.UIColor(hex: "#1F6437")
-        public static let tertiaryLightGreen   = UIKit.UIColor(hex: "#A9C141")
-        public static let accentGold           = UIKit.UIColor(hex: "#C08B00")
-        public static let accentRed            = UIKit.UIColor(hex: "#FA4D56")
-        public static let linkHover            = UIKit.UIColor(hex: "#054ADA")
-    }
-
-    // MARK: - Typography
 
     public enum Typography {
-
-        /// Font family used throughout the Archway Design System.
         public static let fontFamily = "Speedee"
-
-        // MARK: Font Sizes (in points)
-        public enum FontSize {
-            /// Display Large — 36pt
-            public static let displayL: CGFloat  = 36
-            /// Display Medium — 30pt
-            public static let displayM: CGFloat  = 30
-            /// Heading Large — 24pt
-            public static let headingL: CGFloat  = 24
-            /// Heading Medium — 20pt
-            public static let headingM: CGFloat  = 20
-            /// Heading Small — 18pt
-            public static let headingS: CGFloat  = 18
-            /// Body Medium — 16pt
-            public static let bodyM: CGFloat     = 16
-            /// Body Small — 14pt
-            public static let bodyS: CGFloat     = 14
-            /// Body XSmall / Legal — 12pt
-            public static let bodyXS: CGFloat    = 12
-            /// Label Large — 16pt
-            public static let labelL: CGFloat    = 16
-            /// Label Medium — 14pt
-            public static let labelM: CGFloat    = 14
-            /// Label Small — 12pt
-            public static let labelS: CGFloat    = 12
-        }
-
-        // MARK: Line Heights (as multipliers for SwiftUI / CGFloat for UIKit)
-        public enum LineHeight {
-            /// Display Large: 44pt (factor ≈ 1.22)
-            public static let displayL: CGFloat  = 44
-            /// Display Medium: 36pt (factor ≈ 1.20)
-            public static let displayM: CGFloat  = 36
-            /// Heading Large: 32pt (factor ≈ 1.33)
-            public static let headingL: CGFloat  = 32
-            /// Heading Medium: 28pt (factor ≈ 1.40)
-            public static let headingM: CGFloat  = 28
-            /// Heading Small: 24pt (factor ≈ 1.33)
-            public static let headingS: CGFloat  = 24
-            /// Body Medium: 24pt (factor = 1.50)
-            public static let bodyM: CGFloat     = 24
-            /// Body Small: 20pt (factor ≈ 1.43)
-            public static let bodyS: CGFloat     = 20
-            /// Body XSmall: 16pt (factor ≈ 1.33)
-            public static let bodyXS: CGFloat    = 16
-            /// Label Large: 24pt
-            public static let labelL: CGFloat    = 24
-            /// Label Medium: 20pt
-            public static let labelM: CGFloat    = 20
-            /// Label Small: 16pt
-            public static let labelS: CGFloat    = 16
-        }
-
-        // MARK: Font Weights
-        public enum Weight {
-            public static let regular: SwiftUI.Font.Weight = .regular
-            public static let bold:    SwiftUI.Font.Weight = .bold
-        }
-
-        // MARK: Letter Spacing (tracking, in pt)
-        public enum Tracking {
-            /// Display: 0pt (no tracking)
-            public static let display: CGFloat  = 0
-            /// Heading: 0pt (no tracking)
-            public static let heading: CGFloat  = 0
-            /// Body / Label: ~0.25pt
-            public static let body: CGFloat     = 0.25
-            /// XS / Legal: ~0.25pt
-            public static let xs: CGFloat       = 0.25
-        }
-
-        // MARK: Composite Text Styles (SwiftUI)
-        public static var displayL: SwiftUI.Font {
-            .custom(fontFamily, size: FontSize.displayL, relativeTo: .largeTitle).weight(.bold)
-        }
-        public static var displayM: SwiftUI.Font {
-            .custom(fontFamily, size: FontSize.displayM, relativeTo: .title).weight(.bold)
-        }
-        public static var headingL: SwiftUI.Font {
-            .custom(fontFamily, size: FontSize.headingL, relativeTo: .title2).weight(.bold)
-        }
-        public static var headingM: SwiftUI.Font {
-            .custom(fontFamily, size: FontSize.headingM, relativeTo: .title3).weight(.bold)
-        }
-        public static var headingS: SwiftUI.Font {
-            .custom(fontFamily, size: FontSize.headingS, relativeTo: .headline).weight(.bold)
-        }
-        public static var headingS2: SwiftUI.Font {
-            .custom(fontFamily, size: FontSize.headingS, relativeTo: .headline).weight(.regular)
-        }
-        public static var bodyM: SwiftUI.Font {
-            .custom(fontFamily, size: FontSize.bodyM, relativeTo: .body).weight(.regular)
-        }
-        public static var bodyM2: SwiftUI.Font {
-            .custom(fontFamily, size: FontSize.bodyM, relativeTo: .body).weight(.bold)
-        }
-        public static var bodyS: SwiftUI.Font {
-            .custom(fontFamily, size: FontSize.bodyS, relativeTo: .subheadline).weight(.regular)
-        }
-        public static var bodyS2: SwiftUI.Font {
-            .custom(fontFamily, size: FontSize.bodyS, relativeTo: .subheadline).weight(.bold)
-        }
-        public static var bodyXS: SwiftUI.Font {
-            .custom(fontFamily, size: FontSize.bodyXS, relativeTo: .caption).weight(.bold)
-        }
-        public static var labelL: SwiftUI.Font {
-            .custom(fontFamily, size: FontSize.labelL, relativeTo: .body).weight(.regular)
-        }
-        public static var labelM: SwiftUI.Font {
-            .custom(fontFamily, size: FontSize.labelM, relativeTo: .callout).weight(.regular)
-        }
-        public static var labelS: SwiftUI.Font {
-            .custom(fontFamily, size: FontSize.labelS, relativeTo: .caption).weight(.regular)
-        }
+        public static let headlineXlSize: CGFloat = 32
+        public static let headline01Size: CGFloat = 28
+        public static let headline02Size: CGFloat = 24
+        public static let headingSSize: CGFloat = 18
+        public static let bodyLarge01Size: CGFloat = 14
+        public static let bodyLarge02Size: CGFloat = 14
+        public static let bodySmall01Size: CGFloat = 12
+        public static let bodySmall02Size: CGFloat = 12
     }
 
-    // MARK: - Spacing
-
-    /// Spacing scale based on an 8pt grid.
-    /// Usage: padding, margins, gaps between components.
     public enum Spacing {
-        /// spacing-0 → 0pt
-        public static let spacing0:  CGFloat =  0
-        /// spacing-4 → 4pt  (exception: icon-text gap, label-input gap)
-        public static let spacing4:  CGFloat =  4
-        /// spacing-8 → 8pt  (title-to-paragraph, internal rhythm)
-        public static let spacing8:  CGFloat =  8
-        /// spacing-16 → 16pt (sacred lateral margin, grid gutters)
+        public static let spacing4: CGFloat = 4
+        public static let spacing8: CGFloat = 8
+        public static let spacing12: CGFloat = 12
         public static let spacing16: CGFloat = 16
-        /// spacing-24 → 24pt (content group separator)
         public static let spacing24: CGFloat = 24
-        /// spacing-32 → 32pt (thematic division between sections)
         public static let spacing32: CGFloat = 32
-        /// spacing-40 → 40pt (header ↔ marketing block gap)
         public static let spacing40: CGFloat = 40
-        /// spacing-48 → 48pt (reading zone ↔ decision zone separator)
         public static let spacing48: CGFloat = 48
-        /// spacing-56 → 56pt (functional height reference)
         public static let spacing56: CGFloat = 56
-        /// spacing-64 → 64pt (low density / high visual impact)
         public static let spacing64: CGFloat = 64
+        public static let spacing80: CGFloat = 80
+        public static let spacing96: CGFloat = 96
     }
 
-    // MARK: - Corner Radius
-
-    /// Corner radius scale based on multiples of 4.
-    /// Follows the Balance Rule: inner components use a radius 4pt smaller than their container.
     public enum Radius {
-        /// Radius-XS → 4pt — Micro-components: Badges, quantity indicators, "New" tags.
-        public static let xs: CGFloat =  4
-        /// Radius-S  → 8pt — Nested elements: Primary buttons, text inputs, child components.
-        public static let s:  CGFloat =  8
-        /// Radius-M  → 12pt — Standard (default): Product cards, message cards, banners, snackbars.
-        public static let m:  CGFloat = 12
-        /// Radius-L  → 16pt — Large containers: Bottom sheets, confirmation dialogs, full-screen modals.
-        public static let l:  CGFloat = 16
-        /// Radius full (pill shape) — use for chips, tags, floating badges.
+        public static let none: CGFloat = 0
+        public static let xs: CGFloat = 4
+        public static let sm: CGFloat = 8
+        public static let md: CGFloat = 16
+        public static let lg: CGFloat = 24
+        public static let xl: CGFloat = 32
         public static let full: CGFloat = 9999
     }
-}
 
-// MARK: - SwiftUI Color Extension
-
-extension SwiftUI.Color {
-    /// Initialize a Color from a hex string (e.g. "#FFBC0D" or "FFBC0D").
-    init(hex: String) {
-        let hex = hex.trimmingCharacters(in: CharacterSet.alphanumerics.inverted)
-        var int: UInt64 = 0
-        Scanner(string: hex).scanHexInt64(&int)
-        let r, g, b, a: Double
-        switch hex.count {
-        case 6:
-            (r, g, b, a) = (
-                Double((int >> 16) & 0xFF) / 255,
-                Double((int >> 8)  & 0xFF) / 255,
-                Double(int         & 0xFF) / 255,
-                1.0
-            )
-        case 8:
-            (r, g, b, a) = (
-                Double((int >> 24) & 0xFF) / 255,
-                Double((int >> 16) & 0xFF) / 255,
-                Double((int >> 8)  & 0xFF) / 255,
-                Double(int         & 0xFF) / 255
-            )
-        default:
-            (r, g, b, a) = (0, 0, 0, 1)
+    public enum Elevation {
+        public static func applyBorderedDown(to view: UIView) {
+            view.layer.shadowColor = UIColor(red:0.161,green:0.161,blue:0.161,alpha:0.16).cgColor
+            view.layer.shadowOffset = CGSize(width:0,height:8)
+            view.layer.shadowRadius = 8; view.layer.shadowOpacity = 1
         }
-        self.init(red: r, green: g, blue: b, opacity: a)
     }
 }
 
-// MARK: - UIKit UIColor Extension
-
-extension UIKit.UIColor {
-    /// Initialize a UIColor from a hex string (e.g. "#FFBC0D" or "FFBC0D").
+extension UIColor {
     convenience init(hex: String) {
-        let hex = hex.trimmingCharacters(in: CharacterSet.alphanumerics.inverted)
-        var int: UInt64 = 0
-        Scanner(string: hex).scanHexInt64(&int)
-        let r, g, b, a: CGFloat
-        switch hex.count {
-        case 6:
-            (r, g, b, a) = (
-                CGFloat((int >> 16) & 0xFF) / 255,
-                CGFloat((int >> 8)  & 0xFF) / 255,
-                CGFloat(int         & 0xFF) / 255,
-                1.0
-            )
-        case 8:
-            (r, g, b, a) = (
-                CGFloat((int >> 24) & 0xFF) / 255,
-                CGFloat((int >> 16) & 0xFF) / 255,
-                CGFloat((int >> 8)  & 0xFF) / 255,
-                CGFloat(int         & 0xFF) / 255
-            )
-        default:
-            (r, g, b, a) = (0, 0, 0, 1)
-        }
-        self.init(red: r, green: g, blue: b, alpha: a)
+        var h = hex.trimmingCharacters(in:.whitespacesAndNewlines).uppercased()
+        if h.hasPrefix("#") { h.removeFirst() }
+        var rgb: UInt64 = 0; Scanner(string:h).scanHexInt64(&rgb)
+        self.init(red:CGFloat((rgb&0xFF0000)>>16)/255,green:CGFloat((rgb&0x00FF00)>>8)/255,blue:CGFloat(rgb&0xFF)/255,alpha:1)
     }
 }
-
-// MARK: - Usage Examples
-/*
-
- // SwiftUI
- Text("Grandes promociones")
-     .font(DesignTokens.Typography.displayL)
-     .foregroundColor(DesignTokens.Color.primaryGold)
-     .padding(.horizontal, DesignTokens.Spacing.spacing16)
-
- RoundedRectangle(cornerRadius: DesignTokens.Radius.m)
-     .fill(DesignTokens.Color.primaryWhite)
-
- // UIKit
- label.font = UIFont(name: DesignTokens.Typography.fontFamily, size: DesignTokens.Typography.FontSize.headingL)
- view.backgroundColor = DesignTokens.UIColor.primaryGold
- view.layer.cornerRadius = DesignTokens.Radius.m
-
-*/

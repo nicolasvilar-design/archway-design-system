@@ -38,15 +38,26 @@ function extractColorsFromNodes(document) {
 
   function walk(node) {
     if (node.type === "INSTANCE" && node.name === "Color Guide / Swatch") {
-      const props = node.componentProperties || [];
-      const title = props.find(p => p.name?.startsWith("Title"))?.value;
-      const hex   = props.find(p => p.name?.startsWith("Description"))?.value;
-      if (title && hex && /^#[0-9A-Fa-f]{6}$/i.test(hex)) {
+      // componentProperties comes as an object { "Title#320:0": { value, type }, ... }
+      const props = node.componentProperties || {};
+      const entries = typeof props === "object" && !Array.isArray(props)
+        ? Object.entries(props)
+        : [];
+
+      let title = null;
+      let hex   = null;
+
+      for (const [key, val] of entries) {
+        if (key.startsWith("Title"))       title = val?.value;
+        if (key.startsWith("Description")) hex   = val?.value;
+      }
+
+      if (title && hex && /^#[0-9A-Fa-f]{6}$/i.test(hex.trim())) {
         const key = title.toLowerCase()
-          .replace(/mcdonald's\s*/g, "")
+          .replace(/mcdonald's\s*/gi, "")
           .replace(/[^a-z0-9]+/g, "-")
           .replace(/^-|-$/g, "");
-        colors[key] = hex.toUpperCase();
+        colors[key] = hex.trim().toUpperCase();
       }
     }
     if (node.children) node.children.forEach(walk);
