@@ -1,0 +1,76 @@
+name: 🎨 Sync Design Tokens from Figma
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: "Motivo de la sincronización manual"
+        required: false
+        default: "Sincronización manual de tokens"
+
+jobs:
+  sync-tokens:
+    name: Sync tokens from Figma
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+      pull-requests: write
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run sync script
+        env:
+          FIGMA_API_KEY: ${{ secrets.FIGMA_API_KEY }}
+          FIGMA_FILE_ID: ${{ secrets.FIGMA_FILE_ID }}
+        run: node scripts/sync-tokens.mjs
+
+      - name: Check for changes
+        id: changes
+        run: |
+          git diff --quiet && echo "changed=false" >> $GITHUB_OUTPUT || echo "changed=true" >> $GITHUB_OUTPUT
+
+      - name: Create Pull Request
+        if: steps.changes.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: "chore: sync design tokens from Figma [auto]"
+          branch: ds/sync-tokens-${{ github.run_number }}
+          title: "🎨 Design Tokens — Sync desde Figma"
+          body: |
+            ## Tokens actualizados automáticamente desde Figma
+
+            **Disparado por:** ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.reason || 'Push a main' }}
+            **Commit:** ${{ github.sha }}
+            **Fecha:** ${{ github.event.head_commit.timestamp }}
+
+            ### Archivos modificados
+            - `tokens/ios/DesignTokens.swift`
+            - `tokens/android/tokens.xml`
+            - `tokens/android/DesignTokens.kt`
+            - `tokens/web/tokens.css`
+
+            ### Checklist
+            - [ ] Revisar cambios en colores
+            - [ ] Revisar cambios en tipografía
+            - [ ] Revisar cambios en espaciado
+            - [ ] Aprobar y mergear
+
+          labels: |
+            design-system
+            tokens
+            automated
+
+      - name: No changes detected
+        if: steps.changes.outputs.changed == 'false'
+        run: echo "✅ No hay cambios en los tokens. El repo está al día con Figma."
