@@ -1,0 +1,19 @@
+{
+  "name": "archway-design-system-storybook",
+  "version": "1.0.0",
+  "description": "Archway Design System — Storybook",
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build -o storybook-static"
+  },
+  "devDependencies": {
+    "@storybook/html": "^8.0.0",
+    "@storybook/html-webpack5": "^8.0.0",
+    "@storybook/addon-essentials": "^8.0.0",
+    "@storybook/addon-a11y": "^8.0.0",
+    "storybook": "^8.0.0",
+    "webpack": "^5.0.0",
+    "css-loader": "^6.0.0",
+    "style-loader": "^3.0.0"
+  }
+}
