@@ -1,14 +1,21 @@
 name: 🎨 Sync Design Tokens from Figma
 
 on:
-  push:
-    branches: [main]
+  # Triggered by Figma webhook via repository_dispatch
+  repository_dispatch:
+    types: [figma-file-update]
+
+  # Manual trigger
   workflow_dispatch:
     inputs:
       reason:
         description: "Motivo de la sincronización manual"
         required: false
         default: "Sincronización manual de tokens"
+
+  # Fallback: cron diario a las 9am UTC por si el webhook falla
+  schedule:
+    - cron: "0 9 * * 1-5"
 
 jobs:
   sync-tokens:
@@ -43,15 +50,14 @@ jobs:
         if: steps.changes.outputs.changed == 'true'
         uses: peter-evans/create-pull-request@v6
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.FIGMA_WEBHOOK_PAT }}
           commit-message: "chore: sync design tokens from Figma [auto]"
           branch: ds/sync-tokens-${{ github.run_number }}
           title: "🎨 Design Tokens — Sync desde Figma"
           body: |
             ## Tokens actualizados automáticamente desde Figma
 
-            **Disparado por:** ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.reason || 'Push a main' }}
-            **Commit:** ${{ github.sha }}
+            **Disparado por:** ${{ github.event_name == 'repository_dispatch' && 'Figma webhook (FILE_UPDATE)' || github.event_name == 'schedule' && 'Cron diario' || github.event.inputs.reason }}
             **Fecha:** ${{ github.event.head_commit.timestamp }}
 
             ### Archivos modificados
