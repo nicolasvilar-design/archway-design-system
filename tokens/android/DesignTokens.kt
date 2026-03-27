@@ -1,6 +1,6 @@
 // DesignTokens.kt
 // Archway Design System — Auto-generado desde Figma
-// 2026-03-10 — NO editar manualmente
+// 2026-03-27 — NO editar manualmente
 
 package com.archway.designsystem.tokens
 
