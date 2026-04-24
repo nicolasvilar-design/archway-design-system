@@ -1,6 +1,6 @@
 // DesignTokens.swift
 // Archway Design System — Auto-generado desde Figma
-// 2026-03-10 — NO editar manualmente
+// 2026-04-24 — NO editar manualmente
 
 import UIKit
 
